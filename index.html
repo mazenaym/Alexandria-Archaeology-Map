@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alexandria Archaeology Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        #map { height: 100vh; width: 100%; }
+        body { margin: 0; padding: 0; }
+        .custom-popup b { color: #e67e22; }
+    </style>
+</head>
+<body>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // 1. إعداد الخريطة على إسكندرية
+        const map = L.map('map').setView([31.2001, 29.9187], 14);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '©OpenStreetMap, ©CartoDB'
+}).addTo(map);
+
+        // 2. دالة تحميل البيانات من السيرفر المحلي (index.js)
+        async function loadLocalSites() {
+            try {
+                const response = await fetch('/api/sites');
+                const sitesData = await response.json();
+
+                sitesData.forEach(site => {
+                    const { coordinates } = site.geometry;
+                    const props = site.properties;
+
+                    // ترتيب الإحداثيات: Leaflet محتاج [Lat, Lng]
+                    const lat = coordinates[1];
+                    const lng = coordinates[0];
+
+                    const popupContent = `
+                        <div class="custom-popup" style="direction: ltr; text-align: left;">
+                            <b>ID:</b> ${site.id}<br>
+                            <b>Zone:</b> ${props.zone || 'N/A'}<br>
+                            <b>Tkaczow:</b> ${props.num_tkaczow || 'N/A'}<br>
+                            <hr>
+                            <b>Location:</b> ${props.localisation_detaillee || 'No details'}<br>
+                            ${props.commentaire ? `<b>Note:</b> ${props.commentaire}` : ''}
+                        </div>
+                    `;
+
+                    L.marker([lat, lng]).addTo(map).bindPopup(popupContent);
+                });
+
+                console.log(`✅ Loaded ${sitesData.length} sites locally.`);
+            } catch (err) {
+                console.error("❌ Error loading sites:", err);
+            }
+        }
+
+        // تشغيل التحميل
+        loadLocalSites();
+    </script>
+</body>
+</html>

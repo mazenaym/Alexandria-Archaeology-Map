@@ -1,0 +1,3317 @@
+[
+  {
+    "id": 1,
+    "properties": {
+      "zone": "Centre",
+      "localisation_detaillee": "A environ 120 m au nord de l'intersection des rues Fouad et Ahmed Chalbi",
+      "x": 511266.8,
+      "y": 943730.2,
+      "lon_wgs84": 29.913279,
+      "id": 1,
+      "num_tkaczow": "68A",
+      "lat_wgs84": 31.201878,
+      "fid": 1
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.91327166557312,
+        31.201881601037684
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "properties": {
+      "id": 2,
+      "lat_wgs84": 31.197317,
+      "x": 510036.4,
+      "y": 943236.7,
+      "lon_wgs84": 29.900421,
+      "fid": 2,
+      "zone": "Centre",
+      "localisation_detaillee": "A environ 150 m au nord de l'intersection entre les rues Nabi Daniel et Fouad",
+      "num_tkaczow": "49"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900418519973755,
+        31.197320581537937
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "properties": {
+      "fid": 3,
+      "id": 3,
+      "zone": "Centre",
+      "x": 511016.03,
+      "y": 943538.2,
+      "lon_wgs84": 29.910667,
+      "lat_wgs84": 31.200123,
+      "localisation_detaillee": "A environ 50 m au nord de la partie est de la rue Fouad",
+      "num_tkaczow": "65"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.910664558410645,
+        31.20012880064445
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "properties": {
+      "id": 80,
+      "localisation_detaillee": "Sud de la rue Champollion",
+      "lon_wgs84": 29.907366,
+      "lat_wgs84": 31.202545,
+      "fid": 5,
+      "zone": "Mazarita",
+      "num_tkaczow": "116",
+      "x": 510703.97,
+      "y": 943809.75
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907360076904297,
+        31.202551510934413
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "properties": {
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "A 100 m au sud de la station du tramway Ramleh",
+      "num_tkaczow": "89",
+      "y": 943598.75,
+      "fid": 6,
+      "id": 81,
+      "x": 510122.84,
+      "lon_wgs84": 29.90129,
+      "lat_wgs84": 31.20059
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90128755569458,
+        31.200596829058398
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "properties": {
+      "y": 943778.6,
+      "lon_wgs84": 29.902044,
+      "fid": 7,
+      "localisation_detaillee": "A 160 m à l'est de la tour des Romains; sur la rue Abel Hamid Badawy",
+      "zone": "Port Est, Césaréum",
+      "num_tkaczow": "93",
+      "x": 510196.56,
+      "lat_wgs84": 31.202219,
+      "id": 82
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90203857421875,
+        31.20222114500291
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "properties": {
+      "lat_wgs84": 31.200178,
+      "id": 83,
+      "zone": "Port Est, Césaréum",
+      "lon_wgs84": 29.90324,
+      "y": 943551.1,
+      "fid": 8,
+      "localisation_detaillee": "A 350 m au sud-ouest des facultés dentaire et médecine. Dans l'ancienne ecole écossaise, ecole al Manaar",
+      "num_tkaczow": "101",
+      "x": 510308.2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903229475021362,
+        31.200183862931
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "properties": {
+      "num_tkaczow": "101",
+      "y": 943559.6,
+      "fid": 9,
+      "id": 84,
+      "localisation_detaillee": "A 350 m au sud-ouest des facultés dentaire et médecine. Dans l'ancienne ecole écossaise, ecole al Manaar",
+      "x": 510294.4,
+      "lon_wgs84": 29.903093,
+      "lat_wgs84": 31.200253,
+      "zone": "Port Est, Césaréum"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903090000152588,
+        31.20025727926317
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "properties": {
+      "lon_wgs84": 29.900385,
+      "zone": "Port Est, Césaréum",
+      "y": 943687.2,
+      "num_tkaczow": "83",
+      "x": 510037.4,
+      "lat_wgs84": 31.20138,
+      "fid": 10,
+      "id": 85,
+      "localisation_detaillee": "A 50 m au nord de la station du tramway Ramleh"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900375604629517,
+        31.201386048198486
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "properties": {
+      "num_tkaczow": "69",
+      "lon_wgs84": 29.914461,
+      "fid": 11,
+      "zone": "Centre",
+      "localisation_detaillee": "A l'entrée est de la muraille arabe, rue Fouad",
+      "x": 511379.16,
+      "y": 943680.44,
+      "lat_wgs84": 31.201439,
+      "id": 4
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.914451837539673,
+        31.201441109753247
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "properties": {
+      "zone": "Centre",
+      "localisation_detaillee": "A l'est et au bord nord de la rue Fouad",
+      "num_tkaczow": "66",
+      "lat_wgs84": 31.199816,
+      "fid": 12,
+      "id": 5,
+      "x": 511040.62,
+      "y": 943503.8,
+      "lon_wgs84": 29.910929
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.910922050476074,
+        31.199816780415503
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "properties": {
+      "zone": "Centre",
+      "localisation_detaillee": "A l'est et au bord nord de la rue Fouad",
+      "y": 943579.94,
+      "lat_wgs84": 31.200516,
+      "fid": 13,
+      "id": 6,
+      "num_tkaczow": "67",
+      "x": 511196.8,
+      "lon_wgs84": 29.91256
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.91255283355713,
+        31.20052341298974
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "properties": {
+      "localisation_detaillee": "A l'extremité ouest de la rue Al Phara'na",
+      "lat_wgs84": 31.199516,
+      "fid": 14,
+      "y": 943473.6,
+      "lon_wgs84": 29.907637,
+      "id": 7,
+      "zone": "Centre",
+      "num_tkaczow": "61A",
+      "x": 510726.56
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907628297805786,
+        31.19952311337761
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "properties": {
+      "y": 943380.2,
+      "lat_wgs84": 31.198673,
+      "localisation_detaillee": "A l'intersection des rue Fouad et Mahmoud Mourtar (ancienne rue Gerbel)",
+      "num_tkaczow": "62",
+      "x": 510738.6,
+      "fid": 15,
+      "id": 8,
+      "zone": "Centre",
+      "lon_wgs84": 29.907772
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90776777267456,
+        31.198678815566026
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "properties": {
+      "fid": 16,
+      "id": 9,
+      "zone": "Centre",
+      "lon_wgs84": 29.909056,
+      "y": 943544.56,
+      "lat_wgs84": 31.200167,
+      "localisation_detaillee": "A l'intersection des rues Fatimides et des Pharaons.",
+      "num_tkaczow": "63",
+      "x": 510862.6
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90905523300171,
+        31.20017468588547
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "properties": {
+      "zone": "Centre",
+      "localisation_detaillee": "A proximité immédiate du cinéma Amir, juste à l'ouest de l'intersection des rues Safia Zaghloul et Fouad (Horeya)",
+      "num_tkaczow": "53",
+      "y": 943177.75,
+      "fid": 17,
+      "id": 10,
+      "x": 510392.88,
+      "lon_wgs84": 29.904167,
+      "lat_wgs84": 31.196817
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904162883758545,
+        31.19682500480792
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "properties": {
+      "lat_wgs84": 31.20064,
+      "fid": 18,
+      "id": 11,
+      "zone": "Centre",
+      "localisation_detaillee": "Au milieu de la rue des Ptolémées",
+      "num_tkaczow": "64",
+      "y": 943596.7,
+      "lon_wgs84": 29.909426,
+      "x": 510898.25
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.909420013427734,
+        31.2006427140724
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "properties": {
+      "zone": "Centre",
+      "num_tkaczow": "51",
+      "x": 510247.47,
+      "y": 943296.3,
+      "lon_wgs84": 29.90263,
+      "fid": 19,
+      "id": 12,
+      "localisation_detaillee": "Au milieu de la rue San Saba, dans l'église orthodoxe St. Saba",
+      "lat_wgs84": 31.197874
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902628660202026,
+        31.197880396573723
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "properties": {
+      "lon_wgs84": 29.91387,
+      "x": 511324.16,
+      "zone": "Centre",
+      "localisation_detaillee": "Dans les jardins nord de Shallalat",
+      "num_tkaczow": "70",
+      "y": 943830.4,
+      "lat_wgs84": 31.202785,
+      "fid": 22,
+      "id": 17
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.913861751556396,
+        31.20279010783409
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "properties": {
+      "id": 22,
+      "zone": "Centre",
+      "localisation_detaillee": "Entre les rues Nabi Daniel et de l'ancien théâtre Zizinia (puis théâtre Darwish)",
+      "num_tkaczow": "48",
+      "y": 943187.6,
+      "lon_wgs84": 29.901335,
+      "fid": 25,
+      "x": 510122.97,
+      "lat_wgs84": 31.196882
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90133047103882,
+        31.196889246382312
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "properties": {
+      "localisation_detaillee": "Juste à l'est du musée Gréco-Romain",
+      "num_tkaczow": "61",
+      "y": 943510.8,
+      "lon_wgs84": 29.906986,
+      "lat_wgs84": 31.199846,
+      "id": 23,
+      "x": 510664.94,
+      "fid": 26,
+      "zone": "Centre"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906984567642212,
+        31.19985348873115
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "properties": {
+      "localisation_detaillee": "Juste à l'est du musée Gréco-Romain",
+      "num_tkaczow": "61",
+      "lon_wgs84": 29.90734,
+      "lat_wgs84": 31.199987,
+      "id": 24,
+      "zone": "Centre",
+      "x": 510698.78,
+      "y": 943526.3,
+      "fid": 27
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907338619232178,
+        31.199991144787944
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "properties": {
+      "fid": 28,
+      "localisation_detaillee": "Juste à l'est du musée Gréco-Romain",
+      "lat_wgs84": 31.199799,
+      "num_tkaczow": "61",
+      "x": 510709.88,
+      "y": 943505.1,
+      "lon_wgs84": 29.90746,
+      "id": 25,
+      "zone": "Centre"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907456636428833,
+        31.199798426252343
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "properties": {
+      "lat_wgs84": 31.199478,
+      "zone": "Centre",
+      "localisation_detaillee": "Juste à l'est du musée Gréco-Romain",
+      "x": 510691.84,
+      "y": 943469.75,
+      "lon_wgs84": 29.907272,
+      "fid": 29,
+      "id": 26,
+      "num_tkaczow": "61"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90726351737976,
+        31.199486404933765
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "properties": {
+      "id": 28,
+      "localisation_detaillee": "Près de l'intersection des rues Fouad et San Saba",
+      "num_tkaczow": "52",
+      "lon_wgs84": 29.903828,
+      "zone": "Centre",
+      "x": 510360.6,
+      "y": 943174.4,
+      "lat_wgs84": 31.196785,
+      "fid": 30
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90381956100464,
+        31.196788295317234
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "properties": {
+      "id": 15,
+      "zone": "Centre",
+      "num_tkaczow": "60",
+      "x": 510665.47,
+      "y": 943373.06,
+      "lon_wgs84": 29.907005,
+      "localisation_detaillee": "Au sud de la rue du Musée, proche de la rue Fouad ; dans l'enceinte du Musée Gréco-Romain",
+      "lat_wgs84": 31.198603,
+      "fid": 31
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90700602531433,
+        31.198605398008965
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "properties": {
+      "num_tkaczow": "51A",
+      "x": 510311.6,
+      "y": 943308.4,
+      "lon_wgs84": 29.903301,
+      "lat_wgs84": 31.197989,
+      "id": 29,
+      "zone": "Centre",
+      "localisation_detaillee": "Rue Namzy Boutros",
+      "fid": 34
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90329384803772,
+        31.197990523731875
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "properties": {
+      "localisation_detaillee": "Site de l'hôpital grec",
+      "num_tkaczow": "50",
+      "lat_wgs84": 31.198248,
+      "fid": 35,
+      "id": 30,
+      "zone": "Centre",
+      "x": 510170.03,
+      "y": 943338.5,
+      "lon_wgs84": 29.901812
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90180253982544,
+        31.198256663834826
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "properties": {
+      "id": 31,
+      "y": 943395.44,
+      "lon_wgs84": 29.906904,
+      "lat_wgs84": 31.198805,
+      "fid": 36,
+      "zone": "Centre",
+      "localisation_detaillee": "Sous le musée Gréco-Romain",
+      "num_tkaczow": "59",
+      "x": 510655.94
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906898736953735,
+        31.198807296153817
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "properties": {
+      "zone": "Centre",
+      "localisation_detaillee": "Sous le musée Gréco-Romain",
+      "x": 510620.56,
+      "y": 943477.6,
+      "lat_wgs84": 31.199543,
+      "fid": 37,
+      "id": 32,
+      "num_tkaczow": "59",
+      "lon_wgs84": 29.906525
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90652322769165,
+        31.19955064470112
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "properties": {
+      "id": 33,
+      "num_tkaczow": "57",
+      "x": 510616.4,
+      "lat_wgs84": 31.1976,
+      "fid": 38,
+      "zone": "Centre/Kom El Dikka",
+      "localisation_detaillee": "Dans une parcelle coté sud de la rue Fouad, en face de la rue ibn el Sayegh (place Hassan Atman-piazza Carducci))",
+      "y": 943262.3,
+      "lon_wgs84": 29.906504
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90650177001953,
+        31.19760507811759
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "properties": {
+      "zone": "Kom El Dikka",
+      "localisation_detaillee": "Au nord-ouest de l'emprise du site de l'odéon",
+      "x": 510199.97,
+      "y": 943030,
+      "id": 35,
+      "lon_wgs84": 29.902159,
+      "lat_wgs84": 31.195469,
+      "fid": 40,
+      "num_tkaczow": "46"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902156591415405,
+        31.19547592167011
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "properties": {
+      "id": 36,
+      "zone": "Kom El Dikka",
+      "localisation_detaillee": "De l'autre coté de la rue Fouad, en face du Musée Gréco-Romain",
+      "x": 510685.1,
+      "lat_wgs84": 31.198153,
+      "num_tkaczow": "58",
+      "y": 943322.8,
+      "lon_wgs84": 29.907217,
+      "fid": 41
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907209873199463,
+        31.19815571422872
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "properties": {
+      "localisation_detaillee": "Parcelle en face de l'ancien théâtre Zizinia (puis théâtre Darwish)",
+      "x": 510181.25,
+      "y": 943113.7,
+      "id": 37,
+      "zone": "Kom El Dikka",
+      "num_tkaczow": "47",
+      "lon_wgs84": 29.901953,
+      "lat_wgs84": 31.19622,
+      "fid": 42
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901952743530273,
+        31.196228473819872
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "properties": {
+      "id": 13,
+      "localisation_detaillee": "Au sud de l'intersection des rues Safia Zaghloul et Fouad (Horeya)",
+      "commentaire": "chantier Riad",
+      "y": 943198.7,
+      "labelFr": "Riad",
+      "fid": 20,
+      "zone": "Centre",
+      "num_tkaczow": "54",
+      "x": 510445.12,
+      "lon_wgs84": 29.904713,
+      "lat_wgs84": 31.197012
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904710054397583,
+        31.197017729400244
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "properties": {
+      "id": 20,
+      "localisation_detaillee": "Dans une parcelle au sud de l'intersection des rues Nabi Daniel et Fouad ( ou rue Horeya)",
+      "num_tkaczow": "41",
+      "y": 943079.2,
+      "lon_wgs84": 29.901493,
+      "fid": 24,
+      "zone": "Centre",
+      "x": 510137.1,
+      "lat_wgs84": 31.195906
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901190996170044,
+        31.195650294042423
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "properties": {
+      "zone": "Mazarita",
+      "localisation_detaillee": "750 m au sud-ouest de la pointe de Silsileh (au milieu de la rue Abel Hamid Badawy)",
+      "lon_wgs84": 29.904501,
+      "lat_wgs84": 31.203815,
+      "fid": 43,
+      "id": 38,
+      "num_tkaczow": "106A",
+      "x": 510432.38,
+      "y": 943953.25
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90449547767639,
+        31.203808726290646
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "properties": {
+      "id": 39,
+      "localisation_detaillee": "800 m au sud-ouest de la pointe de Silsileh",
+      "num_tkaczow": "105",
+      "lon_wgs84": 29.903849,
+      "zone": "Mazarita",
+      "x": 510369.97,
+      "y": 943923.4,
+      "lat_wgs84": 31.203539,
+      "fid": 44
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903841018676758,
+        31.203533425086746
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "properties": {
+      "fid": 45,
+      "zone": "Mazarita",
+      "localisation_detaillee": "A l'est dans l'emprise des facultés dentaire et de médecine",
+      "num_tkaczow": "115",
+      "y": 943835.4,
+      "id": 40,
+      "x": 510632.88,
+      "lon_wgs84": 29.906616,
+      "lat_wgs84": 31.20277
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906609058380127,
+        31.20277175424779
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "properties": {
+      "y": 943749.25,
+      "lat_wgs84": 31.202026,
+      "id": 41,
+      "zone": "Mazarita",
+      "localisation_detaillee": "A l'est de la rue Sultan Hussein",
+      "x": 511016.4,
+      "num_tkaczow": "121",
+      "lon_wgs84": 29.910648,
+      "fid": 46
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.910643100738525,
+        31.202028431010035
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "properties": {
+      "id": 44,
+      "localisation_detaillee": "Angle sud-ouest des facultés de médecine et dentaire. A quelques metres au sud des anciens terrains de Cricket, sur la muraille arabe.",
+      "x": 510534.5,
+      "lon_wgs84": 29.905611,
+      "lat_wgs84": 31.200401,
+      "zone": "Mazarita",
+      "num_tkaczow": "110",
+      "y": 943573.8,
+      "fid": 47
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.905611276626587,
+        31.20040411175661
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "properties": {
+      "id": 46,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Au nord-ouest de la zone",
+      "x": 510323.03,
+      "lat_wgs84": 31.203266,
+      "num_tkaczow": "104",
+      "y": 943893.44,
+      "lon_wgs84": 29.90336,
+      "fid": 49
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903358221054077,
+        31.203267299828028
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "properties": {
+      "fid": 51,
+      "num_tkaczow": "106B",
+      "y": 943934.7,
+      "lon_wgs84": 29.905024,
+      "lat_wgs84": 31.203651,
+      "id": 48,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Au nord de l'ensemble facultés de dentaire et médecine (rue Alexandre le Grand)",
+      "x": 510481.97
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90502119064331,
+        31.203643545664434
+      ]
+    }
+  },
+  {
+    "id": 218,
+    "properties": {
+      "id": 218,
+      "commentaire": "Chantier Gharaba (CEAlex)",
+      "labelFr": "Gharaba",
+      "fid": 218
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.886127710342407,
+        31.189097342995836
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "properties": {
+      "zone": "Mazarita",
+      "x": 510714.1,
+      "y": 943747.5,
+      "lat_wgs84": 31.201984,
+      "fid": 60,
+      "id": 58,
+      "localisation_detaillee": "Au sud-est des facultés dentaire et médecine (au sud de la rue Champollion)",
+      "num_tkaczow": "117",
+      "lon_wgs84": 29.907478
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907467365264893,
+        31.201991723538328
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "properties": {
+      "y": 943567.94,
+      "lat_wgs84": 31.200352,
+      "fid": 65,
+      "id": 63,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Au sud de la pente des facultés dentaire et médecine, sur la rue Sultan Hussein",
+      "num_tkaczow": "112",
+      "x": 510566.22,
+      "lon_wgs84": 29.905945
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.905943870544434,
+        31.20035822662689
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "properties": {
+      "zone": "Mazarita",
+      "localisation_detaillee": "Au sud de la pente des facultés dentaire et médecine, sur la rue Sultan Hussein",
+      "fid": 66,
+      "id": 64,
+      "num_tkaczow": "112",
+      "x": 510573.34,
+      "y": 943574.9,
+      "lon_wgs84": 29.90602,
+      "lat_wgs84": 31.200415
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90600824356079,
+        31.200422465802262
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "properties": {
+      "id": 65,
+      "x": 510438.28,
+      "fid": 67,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Dans la parcelle juste à l'ouest des facultés dentaire et de médecine, rue du Docteur Adel Wahid el Wakil",
+      "num_tkaczow": "109A",
+      "y": 943719.1,
+      "lon_wgs84": 29.904587,
+      "lat_wgs84": 31.201704
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904581308364868,
+        31.20170724014953
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "properties": {
+      "lat_wgs84": 31.201117,
+      "lon_wgs84": 29.90493,
+      "fid": 68,
+      "id": 66,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Dans la parcelle juste à l'ouest des facultés dentaire et de médecine, rue du Docteur Adel Wahid el Wakil",
+      "num_tkaczow": "109B",
+      "x": 510470.38,
+      "y": 943653.7
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904924631118774,
+        31.201119916898634
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "properties": {
+      "x": 510670.84,
+      "lat_wgs84": 31.20383,
+      "fid": 69,
+      "y": 943952.75,
+      "lon_wgs84": 29.907003,
+      "id": 67,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Dans une parcelle au croisement des rues Champollion et Alexandre le Grand",
+      "num_tkaczow": "108"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90699529647827,
+        31.20382707967576
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "properties": {
+      "id": 68,
+      "localisation_detaillee": "Juste à l'est de la muraille arabe, dans l'enceinte des facultés dentaire et médecine.",
+      "commentaire": "correspondance chez Tkaczow introuvable car sondage négatif",
+      "fid": 70,
+      "zone": "Mazarita",
+      "x": 510634,
+      "y": 943885.6,
+      "lon_wgs84": 29.906624,
+      "lat_wgs84": 31.203222
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906619787216187,
+        31.203230592837045
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "properties": {
+      "lon_wgs84": 29.906097,
+      "lat_wgs84": 31.203375,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste à l'est de la muraille arabe, dans l'enceinte des facultés dentaire et médecine.",
+      "commentaire": "correspondance chez Tkaczow introuvable car sondage négatif",
+      "x": 510584.12,
+      "y": 943903.06,
+      "id": 69,
+      "fid": 71
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906094074249268,
+        31.20337742071554
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "properties": {
+      "num_tkaczow": "118",
+      "lat_wgs84": 31.20041,
+      "id": 70,
+      "localisation_detaillee": "Juste à l'est de la place Al kartoum, rue Sultan Hussein",
+      "x": 510645.34,
+      "y": 943573.6,
+      "lon_wgs84": 29.906775,
+      "fid": 72,
+      "zone": "Mazarita"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90676999092102,
+        31.200413288779885
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "properties": {
+      "lon_wgs84": 29.904633,
+      "lat_wgs84": 31.20301,
+      "fid": 73,
+      "localisation_detaillee": "juste au nord de l'ensemble facultés de dentaire et médecine",
+      "x": 510444.1,
+      "num_tkaczow": "107A",
+      "y": 943864,
+      "id": 71,
+      "zone": "Mazarita"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904624223709106,
+        31.2030195273624
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "properties": {
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste au nord de l'ensemble facultés de dentaire et médecine",
+      "num_tkaczow": "107B",
+      "lat_wgs84": 31.203218,
+      "id": 72,
+      "x": 510486.22,
+      "y": 943886.56,
+      "lon_wgs84": 29.905073,
+      "fid": 74
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90506410598755,
+        31.20322141608706
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "properties": {
+      "lon_wgs84": 29.90864,
+      "fid": 75,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste au nord de la rue Sultan Hussein, proche de la muraille arabe, dans les jardins de Shallalat.",
+      "num_tkaczow": "119A",
+      "y": 943721.94,
+      "id": 73,
+      "x": 510824.56,
+      "lat_wgs84": 31.201763
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.908636808395386,
+        31.201771478408887
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "properties": {
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste au nord de la rue Sultan Hussein, proche de la muraille arabe, dans les jardins de Shallalat.",
+      "id": 74,
+      "num_tkaczow": "119B",
+      "x": 510895.9,
+      "y": 943754,
+      "lon_wgs84": 29.909384,
+      "lat_wgs84": 31.202059,
+      "fid": 76
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.909377098083496,
+        31.202065138467518
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "properties": {
+      "zone": "Mazarita",
+      "x": 510597.88,
+      "y": 943635.06,
+      "lon_wgs84": 29.90627,
+      "lat_wgs84": 31.20096,
+      "id": 75,
+      "localisation_detaillee": "Juste au sud des facultés dentaire et de médecine ;sur la muraille arabe, dans l'enceinte des facultés dentaire et médecine.",
+      "num_tkaczow": "113",
+      "fid": 77
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90626573562622,
+        31.20096390854721
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "properties": {
+      "id": 76,
+      "localisation_detaillee": "Juste au sud des facultés dentaire et de médecine ;sur la muraille arabe, dans l'enceinte des facultés dentaire et médecine.",
+      "num_tkaczow": "114",
+      "x": 510642.06,
+      "y": 943650,
+      "zone": "Mazarita",
+      "lon_wgs84": 29.906733,
+      "lat_wgs84": 31.2011,
+      "fid": 78
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.906727075576782,
+        31.2011015629883
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "properties": {
+      "commentaire": "correspondance chez Tkaczow introuvable car sondage négatif",
+      "lon_wgs84": 29.90562,
+      "lat_wgs84": 31.200768,
+      "fid": 79,
+      "id": 77,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste au sud des facultés dentaire et de médecine ;sur la muraille arabe, dans l'enceinte des facultés dentaire et médecine.",
+      "x": 510535.7,
+      "y": 943614.25
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.905611276626587,
+        31.200771191993184
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "properties": {
+      "num_tkaczow": "111",
+      "fid": 80,
+      "zone": "Mazarita",
+      "localisation_detaillee": "Juste au sud des facultés dentaire et de médecine, dans l'enceinte des facultés dentaire et médecine.",
+      "x": 510548.12,
+      "y": 943656.7,
+      "lon_wgs84": 29.905746,
+      "lat_wgs84": 31.20115,
+      "id": 78,
+      "commentaire": "Num_fouille = 51 et 52 appartiennent au même ensemble"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9057400226593,
+        31.20115662470866
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "properties": {
+      "num_tkaczow": "72A",
+      "y": 943881.94,
+      "fid": 120,
+      "id": 130,
+      "localisation_detaillee": "Juste au nord de la station de tramway Ramleh",
+      "lon_wgs84": 29.902761,
+      "lat_wgs84": 31.203157,
+      "zone": "Port Est, rivage",
+      "x": 510265.8
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90275740623474,
+        31.20315717881232
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "properties": {
+      "y": 943627.1,
+      "lon_wgs84": 29.905848,
+      "lat_wgs84": 31.200886,
+      "id": 79,
+      "zone": "Mazarita",
+      "commentaire": "Num_fouille = 51 et 52 appartiennent au même ensemble",
+      "fid": 81,
+      "localisation_detaillee": "Juste au sud des facultés dentaire et de médecine, dans l'enceinte des facultés dentaire et médecine.",
+      "num_tkaczow": "111",
+      "x": 510557.47
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.905836582183838,
+        31.200890492763392
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "properties": {
+      "y": 943690.9,
+      "lon_wgs84": 29.899883,
+      "lat_wgs84": 31.201408,
+      "fid": 82,
+      "zone": "Port Est, Césaréum",
+      "num_tkaczow": "85",
+      "x": 509989.62,
+      "id": 86,
+      "localisation_detaillee": "A 60 m à l'ouest de la tour des Romains"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.899882078170776,
+        31.20141357897988
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "properties": {
+      "y": 943643.1,
+      "lat_wgs84": 31.20098,
+      "localisation_detaillee": "A 70 m au sud-ouest de la tour des Romains ; tout à l'est de la rue Al Ghorfa El Togareya",
+      "num_tkaczow": "84",
+      "x": 510008.28,
+      "fid": 83,
+      "id": 87,
+      "zone": "Port Est, Césaréum",
+      "lon_wgs84": 29.900084
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90007519721985,
+        31.20098226248426
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "properties": {
+      "id": 88,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "A l'extrémité ouest de la rue Alexandre le Grand",
+      "y": 943755.6,
+      "num_tkaczow": "94",
+      "x": 510231.94,
+      "lon_wgs84": 29.902418,
+      "lat_wgs84": 31.202015,
+      "fid": 84
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902414083480835,
+        31.20201925414345
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "properties": {
+      "fid": 87,
+      "localisation_detaillee": "A l'intersection de Pereyra et Koleyat Al Teb (Rue ouest qui mene aux facultés dentaire et médecine)",
+      "y": 943610.9,
+      "num_tkaczow": "97",
+      "x": 510217.6,
+      "lon_wgs84": 29.902283,
+      "lat_wgs84": 31.200708,
+      "id": 91,
+      "zone": "Port Est, Césaréum"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90227460861206,
+        31.200716130048505
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "properties": {
+      "x": 509954.7,
+      "y": 943561.44,
+      "lon_wgs84": 29.89953,
+      "lat_wgs84": 31.20024,
+      "fid": 88,
+      "id": 92,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Au nord de la rue Saad Zaghloul",
+      "num_tkaczow": "81"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89952802658081,
+        31.20023892518546
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "properties": {
+      "zone": "Port Est, Césaréum",
+      "y": 943708.56,
+      "lon_wgs84": 29.900425,
+      "x": 510041.44,
+      "lat_wgs84": 31.201572,
+      "fid": 89,
+      "id": 93,
+      "localisation_detaillee": "Au nord de la tour des Romains",
+      "num_tkaczow": "86"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900418519973755,
+        31.20157876349998
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "properties": {
+      "num_tkaczow": "87",
+      "x": 510066.5,
+      "y": 943710.94,
+      "lon_wgs84": 29.900688,
+      "id": 94,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Au pied de la tour des Romains",
+      "lat_wgs84": 31.201597,
+      "fid": 90
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900686740875244,
+        31.201597117317732
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "properties": {
+      "lon_wgs84": 29.903776,
+      "id": 95,
+      "localisation_detaillee": "Dans la parcelle à l'intersection des rues Sultan Hussein et via Gessi Pascia (chez Adriani), rue actuelle Abd Al Fatah iahi",
+      "num_tkaczow": "103A",
+      "y": 943435.94,
+      "zone": "Port Est, Césaréum",
+      "x": 510358.12,
+      "lat_wgs84": 31.199142,
+      "fid": 91
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90376591682434,
+        31.199146851153117
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "properties": {
+      "lon_wgs84": 29.903051,
+      "id": 97,
+      "zone": "Port Est, Césaréum",
+      "x": 510290.97,
+      "y": 943618.56,
+      "lat_wgs84": 31.200785,
+      "fid": 93,
+      "localisation_detaillee": "Dans Parcelle appartenant au patriarcat copte, 300 m à l'ouest des facultés dentaire et de médecine",
+      "num_tkaczow": "99"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90304708480835,
+        31.200789545967638
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "properties": {
+      "lon_wgs84": 29.901312,
+      "fid": 94,
+      "id": 102,
+      "localisation_detaillee": "Dans une parcelle au nord de la rue Safia Zaghloul",
+      "num_tkaczow": "91",
+      "lat_wgs84": 31.199696,
+      "zone": "Port Est, Césaréum",
+      "x": 510123.97,
+      "y": 943499.44
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9013090133667,
+        31.1996974782913
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "properties": {
+      "x": 510011.84,
+      "fid": 95,
+      "num_tkaczow": "90",
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Dans une parcelle coté sud, à l'est de la rue Saad Zaghloul",
+      "y": 943539.56,
+      "lon_wgs84": 29.900131,
+      "lat_wgs84": 31.200047,
+      "id": 105
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900128841400146,
+        31.20005538421259
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "properties": {
+      "fid": 96,
+      "id": 106,
+      "localisation_detaillee": "Juste au nord de la station de tramway Ramleh",
+      "num_tkaczow": "82",
+      "y": 943694.56,
+      "lon_wgs84": 29.900536,
+      "lat_wgs84": 31.201448,
+      "zone": "Port Est, Césaréum",
+      "x": 510051.94
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90052580833435,
+        31.201450286675936
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "properties": {
+      "id": 107,
+      "localisation_detaillee": "Juste au sud de la tour des Romains",
+      "y": 943674.8,
+      "zone": "Port Est, Césaréum",
+      "num_tkaczow": "88",
+      "x": 510075.47,
+      "lon_wgs84": 29.900785,
+      "lat_wgs84": 31.201271,
+      "fid": 97
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90078330039978,
+        31.2012759249928
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "properties": {
+      "fid": 98,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Parcelle à l intersection de rues Sultan Hussein et Pereyra (ou rue Mohamed Raafat)",
+      "num_tkaczow": "103",
+      "x": 510315.97,
+      "lat_wgs84": 31.199364,
+      "id": 108,
+      "y": 943460.75,
+      "lon_wgs84": 29.90333
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9033260345459,
+        31.199367102392955
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "properties": {
+      "id": 109,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Parcelle au milieu de la rue qui mène aux facultés dentaire et de médecine Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "x": 510344.03,
+      "fid": 99,
+      "num_tkaczow": "100",
+      "y": 943674,
+      "lon_wgs84": 29.903603,
+      "lat_wgs84": 31.201288
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903594255447388,
+        31.201294278869327
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "properties": {
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Presqu'au croisement de Sultan Hussein et via Pereyra (rue Mohamed Raafat)",
+      "num_tkaczow": "102",
+      "fid": 100,
+      "id": 110,
+      "x": 510262.44,
+      "y": 943467.44,
+      "lon_wgs84": 29.90277,
+      "lat_wgs84": 31.199419
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9027681350708,
+        31.199422165122797
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "properties": {
+      "id": 111,
+      "localisation_detaillee": "Proche des murs du patriarcat copte, parcelle au milieu de la rue Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "num_tkaczow": "98",
+      "x": 510252.06,
+      "lat_wgs84": 31.200878,
+      "zone": "Port Est, Césaréum",
+      "y": 943629.5,
+      "lon_wgs84": 29.902643,
+      "fid": 101
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902639389038086,
+        31.200881315786404
+      ]
+    }
+  },
+  {
+    "id": 112,
+    "properties": {
+      "id": 112,
+      "zone": "Port Est, Césaréum",
+      "y": 943624.7,
+      "lon_wgs84": 29.90114,
+      "lat_wgs84": 31.200823,
+      "localisation_detaillee": "Sous la plateforme de la station tramway Ramleh, au sud de la tour des Romains",
+      "num_tkaczow": "92",
+      "x": 510108.88,
+      "fid": 102
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901137351989746,
+        31.200826253905817
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "properties": {
+      "id": 125,
+      "zone": "Port Est, rivage",
+      "x": 510272.25,
+      "lat_wgs84": 31.20355,
+      "localisation_detaillee": "Au nord-ouest de la station de traway Ramleh, sur la Corniche",
+      "num_tkaczow": "72",
+      "y": 943925.56,
+      "lon_wgs84": 29.902824,
+      "fid": 115
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9028217792511,
+        31.203542601806447
+      ]
+    }
+  },
+  {
+    "properties": {
+      "fid": 220
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.911887645721436,
+        31.20317553232384
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "properties": {
+      "zone": "Centre",
+      "commentaire": "chantier CEAlex du Patriarcat Copte",
+      "x": 509939.5,
+      "y": 943395.9,
+      "labelFr": "Patriarcat Copte",
+      "fid": 121,
+      "id": 18,
+      "localisation_detaillee": "Dans une parcelle à l'est de la rue Saad Zaghloul, proche de l'église Morcossia",
+      "lon_wgs84": 29.899387,
+      "lat_wgs84": 31.198744,
+      "id_geonames": 12534416,
+      "uri_geonames": "https://www.geonames.org/12534416"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.899377822875977,
+        31.19875223306613
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "properties": {
+      "x": 510249.16,
+      "y": 943694.1,
+      "lat_wgs84": 31.201462,
+      "labelFr": "Cinéma Radio",
+      "id": 100,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Dans une parcelle au milieu de la rue Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "commentaire": "chantier CEAlex du cinéma Radio",
+      "fid": 122,
+      "lon_wgs84": 29.902605,
+      "id_geonames": 12534415,
+      "uri_geonames": "https://www.geonames.org/12534415"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902617931365967,
+        31.201496171275977
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "properties": {
+      "y": 943520.06,
+      "lon_wgs84": 29.900475,
+      "fid": 123,
+      "localisation_detaillee": "Dans une parcelle au nord de la rue Safia Zaghloul",
+      "x": 510044.38,
+      "commentaire": "chantier CEAlex du cinéma Majestic",
+      "lat_wgs84": 31.199873,
+      "id_geonames": 12534428,
+      "uri_geonames": "https://www.geonames.org/12534428",
+      "labelFr": "Cinéma Majestic",
+      "id": 104,
+      "zone": "Port Est, Césaréum"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.900472164154053,
+        31.199881019958525
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "properties": {
+      "lon_wgs84": 29.901539,
+      "fid": 124,
+      "id": 103,
+      "commentaire": "chantier CEAlex du Billiardo",
+      "x": 510145.47,
+      "lat_wgs84": 31.199606,
+      "id_geonames": 12534418,
+      "uri_geonames": "https://www.geonames.org/12534418",
+      "labelFr": "Billiardo",
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Dans une parcelle au nord de la rue Safia Zaghloul",
+      "y": 943489.3
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90153431892395,
+        31.199605707324153
+      ]
+    }
+  },
+  {
+    "id": 177,
+    "properties": {
+      "zone": "Mazarita",
+      "commentaire": "Ruines en briques crues, Ptoléaïque tardif ou début époque romaine",
+      "lon_wgs84": 29.91782837892249,
+      "fid": 177,
+      "y": 3659238.598108443,
+      "lat_wgs84": 31.20375209524745,
+      "id": 177,
+      "localisation_detaillee": "Rue Anubis qui va de la rue Foaud à la rue Alexandre le Grand. A 130 m du site 130",
+      "num_tkaczow": "131",
+      "x": 3330437.420782201
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9177348613739,
+        31.203808726290646
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "properties": {
+      "zone": "Port Est, Césaréum",
+      "lon_wgs84": 29.904173,
+      "labelFr": "Cricket Ground",
+      "fid": 125,
+      "uri_geonames": "https://www.geonames.org/12534414",
+      "id": 99,
+      "localisation_detaillee": "Dans une parcelle au centre du \"gouvernment Hospital Hill\", juste au sud de la rue Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "commentaire": "chantier CEAlex du Cricket Ground",
+      "x": 510398,
+      "y": 943642.6,
+      "lat_wgs84": 31.20101,
+      "id_geonames": 12534414
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904162883758545,
+        31.20101897034769
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "properties": {
+      "id": 98,
+      "zone": "Port Est, Césaréum",
+      "y": 943769.8,
+      "id_geonames": 12534413,
+      "uri_geonames": "https://www.geonames.org/12534413",
+      "fid": 126,
+      "localisation_detaillee": "Dans une parcelle à l'extrémité est de la rue Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "commentaire": "chantier CEAlex du jardin du Consulat Britannique",
+      "x": 510396.28,
+      "lon_wgs84": 29.90414,
+      "lat_wgs84": 31.202158,
+      "labelFr": "Consulat Britannique"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904130697250366,
+        31.202166083902156
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "properties": {
+      "y": 943644.9,
+      "lon_wgs84": 29.901958,
+      "labelFr": "Théâtre du Diana",
+      "fid": 127,
+      "id": 101,
+      "commentaire": "chantier CEAlex du Théâtre du Diana",
+      "x": 510187.03,
+      "id_geonames": 12534412,
+      "uri_geonames": "https://www.geonames.org/12534412",
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "Dans une parcelle au milieu de la rue Koleyat El Téb (ou rue Mahmoud Saladin)",
+      "lat_wgs84": 31.201012
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901952743530273,
+        31.20101897034769
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "properties": {
+      "y": 943233.44,
+      "labelFr": "Fouad (Patriarcat grec orthodoxe)",
+      "fid": 128,
+      "x": 510272.78,
+      "lon_wgs84": 29.9029,
+      "lat_wgs84": 31.19731,
+      "id_geonames": 12534419,
+      "id": 21,
+      "zone": "Centre",
+      "localisation_detaillee": "Dans une parcelle entre l'église San-Saba et la rue Fouad (ou rue Horeya)",
+      "commentaire": "chantier CEAlex de Fouad",
+      "uri_geonames": "https://www.geonames.org/12534419"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9028217792511,
+        31.197412354721635
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "properties": {
+      "zone": "Centre",
+      "commentaire": "chantier CEAlex de Lux",
+      "lon_wgs84": 29.901134,
+      "id_geonames": 12534417,
+      "labelFr": "Lux",
+      "id": 19,
+      "localisation_detaillee": "Dans une parcelle au nord de la rue Safia Zaghloul",
+      "x": 510106.97,
+      "y": 943496,
+      "lat_wgs84": 31.199661,
+      "uri_geonames": "https://www.geonames.org/12534417",
+      "fid": 129
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901126623153687,
+        31.19966994701049
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "properties": {
+      "id": 42,
+      "zone": "Mazarita",
+      "num_tkaczow": "120",
+      "lat_wgs84": 31.202147,
+      "id_geonames": 12534424,
+      "fid": 130,
+      "localisation_detaillee": "A l'est de la rue Sultan Hussein, dans les jardins de Shallalat.",
+      "commentaire": "fouille CEAlex d'El Nabih",
+      "x": 510982.88,
+      "y": 943762.8,
+      "lon_wgs84": 29.910295,
+      "uri_geonames": "https://www.geonames.org/12534424",
+      "labelFr": "El-Nabih"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.910149574279785,
+        31.202202791306206
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "properties": {
+      "zone": "Gheneneh",
+      "localisation_detaillee": "A la limite entre Attarine et Minet el Bassal. Sur le plan de Mahmoud Bey, le point est localisé sur la continuation de R8, au nord de L1",
+      "commentaire": "Botti's \"Arsinoeion\"",
+      "x": 3327595.813923418,
+      "y": 3657824.6679908573,
+      "lon_wgs84": 29.892301790195454,
+      "id": 136,
+      "num_tkaczow": "17",
+      "lat_wgs84": 31.192887450105378,
+      "fid": 136
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89229679107666,
+        31.192887830787967
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "properties": {
+      "localisation_detaillee": "Sur la carte de Mahmoud Bey, localisé au nord de L1, ouest de la sorite de R7, près de la côte",
+      "num_tkaczow": "17A",
+      "commentaire": "Wilkinson's \"Arsinoeion\"",
+      "fid": 137,
+      "id": 137,
+      "x": 3327620.6214366467,
+      "y": 3658128.1492997594,
+      "lon_wgs84": 29.892524639878395,
+      "lat_wgs84": 31.195219506948217,
+      "zone": "Gheneneh"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89252209663391,
+        31.195228128798774
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "properties": {
+      "zone": "Gheneneh",
+      "localisation_detaillee": "Fortifications Bab el Bahr, point de jonction entre Gheneneh et Mansheia",
+      "lon_wgs84": 29.892051407484793,
+      "id": 139,
+      "num_tkaczow": "18A",
+      "x": 3327567.941447564,
+      "y": 3658210.550502903,
+      "lat_wgs84": 31.195852696779614,
+      "fid": 139
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89205002784729,
+        31.195861375957932
+      ]
+    }
+  },
+  {
+    "id": 147,
+    "properties": {
+      "id": 147,
+      "zone": "Centre/Attarine",
+      "num_tkaczow": "28",
+      "localisation_detaillee": "Site du cimetière Anglais, entre rue Abou Dardar et rue Abd el Moneim. Dans la carte de Mahmoud Bey, la zone correspond à l'insula L'2-L'3-R8-R7.",
+      "commentaire": "Nécropole \"arabe\" audessus de ruines du IIe et Ve siècles n.è.",
+      "x": 3327933.342157721,
+      "y": 3657350.091133717,
+      "lon_wgs84": 29.895333857912416,
+      "lat_wgs84": 31.18924051984339,
+      "fid": 147
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89533305168152,
+        31.189244192807294
+      ]
+    }
+  },
+  {
+    "id": 148,
+    "properties": {
+      "id": 148,
+      "localisation_detaillee": "Rue Sidi el Metallaoui",
+      "num_tkaczow": "29A",
+      "y": 3657806.5945682977,
+      "lon_wgs84": 29.896583794966237,
+      "zone": "Centre/Attarine",
+      "commentaire": "Les découvertes sont à localiser dans trois points distincts : sur le site de la Gas Company ; dans le lot adjacent appélé \"Cantiere Stefanelli\" et devant la German Catholic School. Date Romain tardif et byzantin (IVe-Ve siècles).",
+      "x": 3328072.4845140763,
+      "lat_wgs84": 31.192748565772806,
+      "fid": 148
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89657759666443,
+        31.192750164396642
+      ]
+    }
+  },
+  {
+    "id": 149,
+    "properties": {
+      "lon_wgs84": 29.904394487955457,
+      "lat_wgs84": 31.193730179757683,
+      "fid": 149,
+      "localisation_detaillee": "entre la place de rue Abd el Moneimet au sud du vieux fort de Kôm el Dikka. Selon Mahmoud Bey, le site devrait être localisé au sud de L'2, entre R5 et R4.",
+      "num_tkaczow": "30",
+      "x": 3328941.9668803783,
+      "y": 3657934.335422904,
+      "id": 149,
+      "zone": "Centre/Kôm el Dikka",
+      "commentaire": "Bains ou maison privée. Datation sur base céramologique entre le IIe et le IV siècle n.è."
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904388189315796,
+        31.193732180273685
+      ]
+    }
+  },
+  {
+    "id": 150,
+    "properties": {
+      "y": 3657934.937523287,
+      "lat_wgs84": 31.19373480652394,
+      "fid": 150,
+      "localisation_detaillee": "Rue Nabi Daniel au croisement avec rue Bardissi, autour de la petite mosquée Abd el Razak. Selon Mahmoud Bey, sur le côté est de R5, entre L'2 et L1 (plus près de L'2).",
+      "zone": "Centre/Nabi Daniel",
+      "num_tkaczow": "40",
+      "commentaire": "Colonnade de la rue R5 et bâtiments le long de celui-ci",
+      "x": 3328674.7745359167,
+      "lon_wgs84": 29.90199425828716,
+      "id": 150
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901984930038452,
+        31.193741357944077
+      ]
+    }
+  },
+  {
+    "id": 156,
+    "properties": {
+      "lat_wgs84": 31.174928702142306,
+      "id": 156,
+      "num_tkaczow": "5",
+      "x": 3327208.1483580275,
+      "y": 3655487.8638018025,
+      "fid": 156,
+      "zone": "Gabbari",
+      "localisation_detaillee": "Gabbari sud, dans les jardins du palais de Ibrahim Pasha",
+      "commentaire": "Mosaïque de Méduse",
+      "lon_wgs84": 29.88881933117028
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.88901376724243,
+        31.174723315322595
+      ]
+    }
+  },
+  {
+    "id": 140,
+    "properties": {
+      "x": 3328361.733251288,
+      "lon_wgs84": 29.899182160581734,
+      "fid": 140,
+      "id": 140,
+      "zone": "Attarine",
+      "localisation_detaillee": "Selon Mahmoud Bey, localisé sur le côté sud de L1, entre R6 et R5",
+      "num_tkaczow": "27",
+      "commentaire": "Temple de Serapis et Isis",
+      "y": 3658069.721587813,
+      "lat_wgs84": 31.19477053237969
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.899109601974487,
+        31.194750896255314
+      ]
+    }
+  },
+  {
+    "id": 146,
+    "properties": {
+      "id": 146,
+      "zone": "Centre/Attarine",
+      "localisation_detaillee": "Côté sud de rue Fouad, 160 m à l'est de la mosquée Attarine",
+      "num_tkaczow": "26",
+      "fid": 146,
+      "commentaire": "\"Palais ruiné\" - Bains",
+      "x": 3328392.527433564,
+      "y": 3658002.7074395544,
+      "lon_wgs84": 29.89945878942774,
+      "lat_wgs84": 31.194255574655948
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.899388551712036,
+        31.194236950824532
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "properties": {
+      "id": 132,
+      "zone": "Minet el Bassal",
+      "num_tkaczow": "11",
+      "commentaire": "Bains",
+      "lon_wgs84": 29.890881835175705,
+      "localisation_detaillee": "Selon Mahmoud Bey, entre L'2 et L'3, à l'ouest de R8",
+      "x": 3327437.7452536705,
+      "y": 3657093.7609349885,
+      "lat_wgs84": 31.18727066799732,
+      "fid": 132
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.890934228897095,
+        31.187243344530003
+      ]
+    }
+  },
+  {
+    "id": 138,
+    "properties": {
+      "num_tkaczow": "18",
+      "x": 3327999.968855747,
+      "y": 3658427.271188899,
+      "lat_wgs84": 31.197518008239655,
+      "id": 138,
+      "zone": "Gheneneh",
+      "fid": 138,
+      "localisation_detaillee": "A la limite avec Mansheya. Sur le plan de Mahmoud Bey, le point est déjà derrière la ligne de côte, avec seulement un angle sur la \"Place des Consuls\", sur l'axe de R6.",
+      "lon_wgs84": 29.89593237572409
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.895890951156616,
+        31.19743070934767
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "properties": {
+      "fid": 133,
+      "id": 133,
+      "zone": "Karmous",
+      "localisation_detaillee": "Quartier Karmous, au bord de Bab Sidra",
+      "lat_wgs84": 31.182016712376676,
+      "labelFr": "Sérapéum",
+      "num_tkaczow": "15",
+      "commentaire": "Sérapéum",
+      "x": 3328012.382061668,
+      "y": 3656410.1074389974,
+      "lon_wgs84": 29.896043885450126
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.895944595336914,
+        31.182020747696086
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "properties": {
+      "localisation_detaillee": "Secteur sud-occidental de Minet el Bassal, à côté du pont sur le canal Mahmoudieh",
+      "num_tkaczow": "8",
+      "x": 3326763.2548821433,
+      "lon_wgs84": 29.884822785078367,
+      "lat_wgs84": 31.186191883311505,
+      "id": 131,
+      "zone": "Minet el Bassal",
+      "y": 3656953.3845710275,
+      "fid": 131
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.88502264022827,
+        31.18616029892013
+      ]
+    }
+  },
+  {
+    "id": 157,
+    "properties": {
+      "id": 157,
+      "zone": "Minet el Bassal",
+      "localisation_detaillee": "Zone qui va de la rue Ibrahim Ier au pont sur le canal Mahmoudieh. Selon Mahmoud Bey, le site se trouve à l'intérieur des murs de la villeentre les rues L'3 et L'4",
+      "num_tkaczow": "9A",
+      "lon_wgs84": 29.886366010685556,
+      "lat_wgs84": 31.18325423950997,
+      "fid": 157,
+      "commentaire": "Ruines de l'Antiquité tardive couvertes par un cimetière arabe",
+      "x": 3326935.045970915,
+      "y": 3656571.1331241247
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.88654613494873,
+        31.1832874145189
+      ]
+    }
+  },
+  {
+    "id": 163,
+    "properties": {
+      "id": 163,
+      "x": 3327596.592408117,
+      "y": 3657731.238357029,
+      "lat_wgs84": 31.192169492452674,
+      "fid": 163,
+      "zone": "Labbane",
+      "localisation_detaillee": "Rue Ragab. Selon Mahmoud Bey, au sud de la rue L1, à la sortie de la rue transversale R8(?)",
+      "num_tkaczow": "10B",
+      "commentaire": "Citerne romaine ",
+      "lon_wgs84": 29.892308783442488
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89230751991272,
+        31.19217196336622
+      ]
+    }
+  },
+  {
+    "id": 164,
+    "properties": {
+      "id": 164,
+      "zone": "Karmous/Kom es Shouqafa",
+      "localisation_detaillee": "Selon Mahmoud Bey, la zone est limitrofe aux murs de la ville ancienne. Aujourdh'ui, la zone est couverte par des bâtiments contemporains. Quelques centaines de metres au sud de \"Scavo D\"",
+      "num_tkaczow": "13",
+      "commentaire": "Deux etablissements contemporains, Complex A et B, les deux datés au tournant du IIe siècle n.è. ",
+      "x": 3327903.321789444,
+      "y": 3656042.3679886865,
+      "lon_wgs84": 29.89506418035584,
+      "lat_wgs84": 31.17919047186512,
+      "fid": 164
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89505410194397,
+        31.17919363308583
+      ]
+    }
+  },
+  {
+    "id": 166,
+    "properties": {
+      "lon_wgs84": 29.89683218297535,
+      "num_tkaczow": "16",
+      "commentaire": "Colonne, sarcophage et fragments de statue en porphyre, citernes et bassins, époque romaine ou romine tardive",
+      "y": 3657189.0708066155,
+      "x": 3328100.134940769,
+      "lat_wgs84": 31.18800311214458,
+      "fid": 166,
+      "id": 166,
+      "zone": "Bab Sidra",
+      "localisation_detaillee": "la maison monastique et l’école des Salésiens, à l’intersection de la rue de la Colonne et de celle du Premier Khédive, un peu au nord-est du cimetière musulman de Bab Sidra, près de la porte aujourd’hui disparue de ce nom dans la muraille arabe de la ville. Sur le plan de Mahmoud Bey, cet emplacement correspond au croisement des rues L’3 et R7."
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.8968243598938,
+        31.18800514037413
+      ]
+    }
+  },
+  {
+    "id": 169,
+    "properties": {
+      "localisation_detaillee": "420 m à l'est de la \"Tour Sarrasine\" (tour D des fortifications arabes sur le plan de Smyth",
+      "commentaire": "Bains romains, colonnes datables au torunant du IIIe siècle n.è.",
+      "x": 3327708.8850348936,
+      "y": 3658096.832353392,
+      "lat_wgs84": 31.19497885920528,
+      "id": 169,
+      "zone": "Gheneneh",
+      "num_tkaczow": "20",
+      "lon_wgs84": 29.893317525271765,
+      "fid": 169
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89331603050232,
+        31.194980335278544
+      ]
+    }
+  },
+  {
+    "id": 170,
+    "properties": {
+      "zone": "Gheneneh",
+      "localisation_detaillee": "Sur la côte, entre les sorties des rue R6 et R5 sur le plan de Mahmoud Bey. Vestiges decouverts à proximité des terrains Antoniades, sur le boulevard Ramleh (Corniche) ",
+      "num_tkaczow": "22",
+      "commentaire": "Colonnes en prophyre (ou granite) indiquent une date à l'époque romaine ou romaine tardive",
+      "lat_wgs84": 31.198600224353704,
+      "id": 170,
+      "x": 3328222.2698879465,
+      "y": 3658568.110923458,
+      "lon_wgs84": 29.89792933987309,
+      "fid": 170
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.897918701171875,
+        31.198605398008965
+      ]
+    }
+  },
+  {
+    "id": 197,
+    "properties": {
+      "num_tkaczow": "29B",
+      "commentaire": "Les découvertes sont à localiser dans trois points distincts : sur le site de la Gas Company ; dans le lot adjacent appélé \"Cantiere Stefanelli\" et devant la German Catholic School. Date Romain tardif et byzantin (IVe-Ve siècles).",
+      "lon_wgs84": 29.896910192653767,
+      "fid": 197,
+      "id": 197,
+      "zone": "Centre/Attarine",
+      "y": 3657724.014774028,
+      "lat_wgs84": 31.192113982785383,
+      "localisation_detaillee": "Rue Sidi el Metallawi",
+      "x": 3328108.8189384476
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.896910190582275,
+        31.19211689641719
+      ]
+    }
+  },
+  {
+    "id": 199,
+    "properties": {
+      "lon_wgs84": 29.902832662740067,
+      "lat_wgs84": 31.193414331777635,
+      "id": 199,
+      "zone": "Centre",
+      "num_tkaczow": "31",
+      "x": 3328768.1052926932,
+      "y": 3657893.23287807,
+      "localisation_detaillee": "Sur la rue Abd el Moneim, près du carrefour avec la rue Nabi Daniel, au sud du fort de Kôm el Dikka",
+      "commentaire": "Colonnade, pavement et façade de la rue L'2",
+      "fid": 199
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902832508087158,
+        31.193420138950074
+      ]
+    }
+  },
+  {
+    "id": 200,
+    "properties": {
+      "commentaire": "Ruines d'une maison (villa ?), début époque romaine",
+      "x": 3328943.3595243404,
+      "lon_wgs84": 29.90440699828902,
+      "lat_wgs84": 31.1947095517361,
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Au sud-est du théâtre (Tkaczow 33)",
+      "num_tkaczow": "32",
+      "y": 3658061.7858379357,
+      "fid": 200,
+      "id": 200
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904398918151855,
+        31.194714185959995
+      ]
+    }
+  },
+  {
+    "id": 203,
+    "properties": {
+      "id": 203,
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Zone entre le théâtre et les bâtiments du City Fire Department sur la rue Abd el Moneim",
+      "x": 3328997.805185063,
+      "num_tkaczow": "35",
+      "commentaire": "Ruines d'un quartier d'habitat, nécropole \"Arabe\", dépotoir",
+      "y": 3658058.493734999,
+      "lon_wgs84": 29.904896091980827,
+      "lat_wgs84": 31.19468425423424,
+      "fid": 203
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904892444610596,
+        31.19468665322914
+      ]
+    }
+  },
+  {
+    "id": 204,
+    "properties": {
+      "localisation_detaillee": "Limite orientale de l'insula L1-L'2-R5-R4 selon Mahmoud Bey",
+      "num_tkaczow": "34A",
+      "commentaire": "Rue d'époque romaine (Ier siècle n.è.)",
+      "x": 3328752.5320620392,
+      "lon_wgs84": 29.90269276602887,
+      "id": 204,
+      "zone": "Centre/Kôm el Dikka",
+      "y": 3657979.74413096,
+      "lat_wgs84": 31.19407911674919,
+      "fid": 204
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902682304382324,
+        31.19408093112358
+      ]
+    }
+  },
+  {
+    "id": 201,
+    "properties": {
+      "id": 201,
+      "zone": "Centre/Kôm el Dikka",
+      "num_tkaczow": "33",
+      "commentaire": "",
+      "y": 3658047.4317263234,
+      "lon_wgs84": 29.903898542732957,
+      "labelFr": "Théâtre romain",
+      "localisation_detaillee": "Selon Mahmoud Bey, ce site correspond au côté nord de la rue L'2, entre R4 et R5",
+      "x": 3328886.7585107484,
+      "lat_wgs84": 31.194599250407315,
+      "fid": 201
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903937578201294,
+        31.194631587743388
+      ]
+    }
+  },
+  {
+    "id": 165,
+    "properties": {
+      "localisation_detaillee": "Dépression entre la colline du Sérapéum et la colline Abd el Hassem. Sur le plan de Mahmoud Bey, site au sud de L'6 et à l'ouest de R8",
+      "y": 3656231.2390150637,
+      "lon_wgs84": 29.896434712273148,
+      "lat_wgs84": 31.180642039873266,
+      "id": 165,
+      "zone": "Karmous",
+      "num_tkaczow": "14",
+      "commentaire": "",
+      "x": 3328055.888704595,
+      "labelFr": "Stade",
+      "fid": 165
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.896427392959595,
+        31.180643916710224
+      ]
+    }
+  },
+  {
+    "id": 176,
+    "properties": {
+      "localisation_detaillee": "Les vestiges ont été découvertes près du Musée de Beaux arts sur la rue Menasce. Une nécropole a été localisée au sud des rails ",
+      "commentaire": "Quartier d'habitat de l'Antiquité tardive et nécropole arabe",
+      "x": 3329836.884844868,
+      "id": 176,
+      "zone": "Moharram Bey",
+      "num_tkaczow": "134",
+      "y": 3658067.7389659123,
+      "lon_wgs84": 29.912433672810796,
+      "lat_wgs84": 31.194755297331696,
+      "fid": 176
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.912348985671997,
+        31.194787606536423
+      ]
+    }
+  },
+  {
+    "id": 202,
+    "properties": {
+      "lat_wgs84": 31.194538096881214,
+      "fid": 202,
+      "id": 202,
+      "num_tkaczow": "34",
+      "x": 3328847.33377636,
+      "lon_wgs84": 29.90354438431822,
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "La villa se trouve en sous du sol du portique du théâtre et partiellement en sous du théâtre (Tkacow 33)",
+      "commentaire": "Villa romaine datée au premier siècle",
+      "y": 3658039.4734926973
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90356206893921,
+        31.194567344636184
+      ]
+    }
+  },
+  {
+    "id": 172,
+    "properties": {
+      "num_tkaczow": "24",
+      "y": 3657980.6786841154,
+      "lat_wgs84": 31.194086298181276,
+      "fid": 172,
+      "id": 172,
+      "zone": "Centre/Attarine",
+      "localisation_detaillee": "Côté sud de a rue Fouad, en face de la mosquée Attarine. Selon Mahmoud Bey, section de L1 entre R5 et R6",
+      "commentaire": "Colonnade datable à l'époque romaine (plusieurs dates, IIe - IIIe siècles ou IIIe - IVe siècles)",
+      "x": 3328102.734742597,
+      "lon_wgs84": 29.896855537392522
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.8968243598938,
+        31.194025865285354
+      ]
+    }
+  },
+  {
+    "id": 167,
+    "properties": {
+      "id": 167,
+      "x": 3327932.8321923465,
+      "y": 3658297.5445181835,
+      "lat_wgs84": 31.196521174239756,
+      "zone": "Geneneh",
+      "localisation_detaillee": "Site de la Banque Crédit Lyonnais ; Sur le plan de Mahmoud Bey, au nord de L1, ouest de R6 et près de la côte",
+      "num_tkaczow": "19",
+      "commentaire": "Basilica ; du Ve au VIIe siècles n.è. ",
+      "lon_wgs84": 29.895329276815513,
+      "fid": 167
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89533305168152,
+        31.196439554445575
+      ]
+    }
+  },
+  {
+    "id": 168,
+    "properties": {
+      "localisation_detaillee": "Difficile à rélocalisermais selon Breccia sur la rue des coiffeurs (qui est rélativement courte). Sur le plan de Mahmoud Bey, au nord de L1 et à l'ouest de R6",
+      "num_tkaczow": "21",
+      "x": 3328040.4285907503,
+      "fid": 168,
+      "lon_wgs84": 29.896295831707533,
+      "lat_wgs84": 31.196266366928864,
+      "id": 168,
+      "zone": "Gheneneh",
+      "commentaire": "Ruine d'une maison d'époque romaine ?",
+      "y": 3658264.3844479127
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89627718925476,
+        31.19620094152964
+      ]
+    }
+  },
+  {
+    "id": 171,
+    "properties": {
+      "localisation_detaillee": "Lot sur le côté gauche (à rectifier avec un point cardinal) du bâtiment de la Greek Community School. Selon le plan de Mahmoud Bey, côté nord de L1, à l'ouest du carrefour avec R6.",
+      "num_tkaczow": "23",
+      "commentaire": "colonnade et ruines daté à la période romaine tardive",
+      "x": 3328026.091520883,
+      "lon_wgs84": 29.896167039617627,
+      "lat_wgs84": 31.194437713083463,
+      "id": 171,
+      "zone": "Attarine",
+      "y": 3658026.410026305,
+      "fid": 171
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.896159172058105,
+        31.194383792661014
+      ]
+    }
+  },
+  {
+    "id": 205,
+    "properties": {
+      "zone": "Centre/Kôm el Dikka",
+      "num_tkaczow": "36",
+      "lon_wgs84": 29.90261070061392,
+      "lat_wgs84": 31.19502878247385,
+      "fid": 205,
+      "id": 205,
+      "localisation_detaillee": "Près de le mosquée Nabi Daniel. Selon Mahmoud Bey, partie orientale de l'insula L1-L'2-R5-R4",
+      "commentaire": "Ruines d'une structure large (?)",
+      "x": 3328743.396581835,
+      "y": 3658103.3291637492
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902607202529907,
+        31.195035400561352
+      ]
+    }
+  },
+  {
+    "id": 206,
+    "properties": {
+      "num_tkaczow": "37",
+      "commentaire": "Citerne tardo-romaine ou Byzantine",
+      "y": 3658045.3847896773,
+      "lon_wgs84": 29.902359030813315,
+      "fid": 206,
+      "id": 206,
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Mosquée Nabi Daniel",
+      "x": 3328715.380827784,
+      "lat_wgs84": 31.19458352111744
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902349710464478,
+        31.194585699814112
+      ]
+    }
+  },
+  {
+    "id": 211,
+    "properties": {
+      "lon_wgs84": 29.90409154241056,
+      "lat_wgs84": 31.195855621268205,
+      "zone": "Cnetre/Kôm el Dikka",
+      "localisation_detaillee": "Partie septentionale de Kôm el Dikka",
+      "num_tkaczow": "44",
+      "commentaire": "Bains romains tardifs ",
+      "id": 211,
+      "x": 3328908.2431365824,
+      "y": 3658210.9310873286,
+      "fid": 211
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904087781906128,
+        31.195861375957932
+      ]
+    }
+  },
+  {
+    "id": 212,
+    "properties": {
+      "zone": "Centre/Kôm el Dikka",
+      "num_tkaczow": "44A",
+      "lat_wgs84": 31.195743014592942,
+      "id": 212,
+      "localisation_detaillee": "Adjacent au mur ouest des bains",
+      "commentaire": "Restes d'une villa romaine (100-200 n.è.)",
+      "x": 3328865.9593749573,
+      "y": 3658196.2767911367,
+      "lon_wgs84": 29.903711700917178,
+      "fid": 212
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903701543807983,
+        31.195751246321635
+      ]
+    }
+  },
+  {
+    "id": 213,
+    "properties": {
+      "lon_wgs84": 29.902958786812764,
+      "lat_wgs84": 31.195529995545336,
+      "id": 213,
+      "num_tkaczow": "45",
+      "commentaire": "Continuation du portique du théâtre",
+      "y": 3658168.55517659,
+      "fid": 213,
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Partie nord-occidentale de Kôm el Dikka. Partie nord de l'insula L1-L'2-R5-R4",
+      "x": 3328782.1453602426
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902950525283813,
+        31.195530986664494
+      ]
+    }
+  },
+  {
+    "id": 214,
+    "properties": {
+      "id": 214,
+      "localisation_detaillee": "Extension de Kôm el Dikka sur Safia Zaghloul",
+      "num_tkaczow": "55",
+      "commentaire": "Quartier d'habitat et partie de la rue R4",
+      "lon_wgs84": 29.905202780803712,
+      "zone": "Centre/Kôm el Dikka",
+      "x": 3329031.9456286584,
+      "y": 3658188.4143434893,
+      "lat_wgs84": 31.195682597846428,
+      "fid": 214
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.905192852020264,
+        31.195687003974612
+      ]
+    }
+  },
+  {
+    "id": 187,
+    "properties": {
+      "id": 187,
+      "zone": "Hadra",
+      "localisation_detaillee": "Quartier sur le côté sud de la rue Abouqir, s’étendant jusqu’au canal Mahmoudieh, limitrophe à l’ouest de Moharrem Bey et de Kom el Gouilleh ; dans le réseau de Mahmoud Bey, il correspond à la zone au sud de L’2 et à l’est de R2 bis.",
+      "y": 3659086.402576149,
+      "lon_wgs84": 29.927117005584222,
+      "num_tkaczow": "145",
+      "commentaire": "Nécropole ptolémaïque ",
+      "x": 3331471.4259723537,
+      "lat_wgs84": 31.202582684039324,
+      "fid": 187
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.927111864089966,
+        31.20258821818892
+      ]
+    }
+  },
+  {
+    "id": 210,
+    "properties": {
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Zone entre la Great Cistern (Tkaczow 42) et les bains romains (Tkaczow 44)",
+      "num_tkaczow": "43",
+      "lat_wgs84": 31.195420289218863,
+      "fid": 210,
+      "id": 210,
+      "commentaire": "Villa romaine et bâtiments publics époque romaine tardive",
+      "x": 3328961.8337528943,
+      "y": 3658154.278372034,
+      "lon_wgs84": 29.904572955107742
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.90457057952881,
+        31.19542085664368
+      ]
+    }
+  },
+  {
+    "id": 216,
+    "properties": {
+      "id": 216,
+      "localisation_detaillee": "Au sud de L1, près de l'intersection avec R3",
+      "x": 3329937.095744046,
+      "y": 3658598.0877752206,
+      "fid": 216,
+      "zone": "Centre - Moharram Bey",
+      "num_tkaczow": "71",
+      "commentaire": "Vestiges de la rue L'Alpha",
+      "lon_wgs84": 29.913333882634465,
+      "lat_wgs84": 31.19883056564979
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.913175106048584,
+        31.198853182035748
+      ]
+    }
+  },
+  {
+    "id": 207,
+    "properties": {
+      "id": 207,
+      "y": 3658029.436377398,
+      "lat_wgs84": 31.194460968529665,
+      "fid": 207,
+      "zone": "Centre",
+      "localisation_detaillee": "Rue Nabi Daniel, en face de la mosquée",
+      "num_tkaczow": "38",
+      "commentaire": "Colonnade, ruines d'un bâtiment, nécropole \"Arabe\"",
+      "x": 3328587.7373071946,
+      "lon_wgs84": 29.901212389558676
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901126623153687,
+        31.19445721349382
+      ]
+    }
+  },
+  {
+    "id": 215,
+    "properties": {
+      "id": 215,
+      "y": 3658193.1764074564,
+      "lon_wgs84": 29.90630047613411,
+      "lat_wgs84": 31.19571919057947,
+      "labelFr": "Kopron Mons",
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Découverte entre le lot n° 15 sur la rue Safia Zaghloul et aussi sur le lot n° 16. ",
+      "num_tkaczow": "56",
+      "commentaire": "Ruines d'habitations et d'un atélier ",
+      "x": 3329154.1405138844,
+      "fid": 215
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.9062979221344,
+        31.19572371389252
+      ]
+    }
+  },
+  {
+    "id": 174,
+    "properties": {
+      "localisation_detaillee": "Juste au sud des fortifications arabes",
+      "num_tkaczow": "133",
+      "fid": 174,
+      "id": 174,
+      "zone": "Moharram Bey",
+      "commentaire": "Maison avec mosaïque (romaine?)",
+      "x": 3329351.2916174876,
+      "y": 3658054.2016148805,
+      "lon_wgs84": 29.90807151463059,
+      "lat_wgs84": 31.19465127229162
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.907907247543335,
+        31.194677475650394
+      ]
+    }
+  },
+  {
+    "id": 175,
+    "properties": {
+      "localisation_detaillee": "Juste au sud des fortifications arabes, partie nord de l'insula L'2-L'3-R3-R2 de la carte de Mahmoud Bey",
+      "commentaire": "Vestiges de structures romaines, rues, ruines, debris",
+      "lon_wgs84": 29.90925739414814,
+      "lat_wgs84": 31.19537419209186,
+      "y": 3658148.2794551784,
+      "fid": 175,
+      "id": 175,
+      "zone": "Moharram Bey",
+      "num_tkaczow": "132",
+      "x": 3329483.3031215235
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.909108877182007,
+        31.19536579158519
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "properties": {
+      "id": 27,
+      "num_tkaczow": "67A",
+      "commentaire": "Colonnades et ruines observées sur environ 300 m vers l'ouest suivant l'axe de la rue Fouad (via Canopia)",
+      "x": 511181.44,
+      "y": 943512.6,
+      "lat_wgs84": 31.199907,
+      "zone": "Centre",
+      "localisation_detaillee": "Parcelle au nord de la rue du general Mahmoud hamdi ratab, rue perpendiculaire à la rue Fouad (est)",
+      "lon_wgs84": 29.912405,
+      "fid": 33
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.910900592803955,
+        31.19939463376187
+      ]
+    }
+  },
+  {
+    "id": 209,
+    "properties": {
+      "zone": "Centre/Kôm el Dikka",
+      "localisation_detaillee": "Selon Mahmud Bey, il s’agissait de la zone comprise à l’intérieur de l’insula L1-L’2-R5-R4. À l’est, la structure des citernes donnait sur la rue R4 ; au nord, une ligne d’une petite rue latitudinale L’alpha, relevée par Breccia et partiellement remise en question par les résultats des explorations polonaises. La distance entre les citernes et la rue L’2 n’était pas supérieure à 50 m.",
+      "num_tkaczow": "42",
+      "commentaire": "Great Cistern (kastellon)",
+      "x": 3328979.235121432,
+      "y": 3658112.383356337,
+      "fid": 209,
+      "id": 209,
+      "lon_wgs84": 29.904729274260962,
+      "lat_wgs84": 31.195098357323353,
+      "labelFr": "Kastellon"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.904720783233643,
+        31.195099643350773
+      ]
+    }
+  },
+  {
+    "id": 173,
+    "properties": {
+      "zone": "Centre/Attarine",
+      "y": 3658072.5601554224,
+      "labelFr": "Mosquée el-Attarine",
+      "fid": 173,
+      "id": 173,
+      "localisation_detaillee": "Mosquée Attarine",
+      "num_tkaczow": "25",
+      "x": 3328123.8730165283,
+      "lon_wgs84": 29.897045425738042,
+      "lat_wgs84": 31.19479234476121
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.89701747894287,
+        31.194741718682835
+      ]
+    }
+  },
+  {
+    "id": 158,
+    "properties": {
+      "id": 158,
+      "commentaire": "Inscriptions de l'époque de Constantin",
+      "lon_wgs84": 29.886299977506543,
+      "lat_wgs84": 31.186258645719537,
+      "fid": 158,
+      "zone": "Minet el Bassal",
+      "localisation_detaillee": "A côté des fortifications arabes, entre la porte occidentale (Porte de Gabbari) et la mer, derrière la Bourse Minet el Bassal. Selon Mahmoud Bey, insula au sud de L'2",
+      "num_tkaczow": "9",
+      "x": 3326927.695191052,
+      "y": 3656962.0719524045
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.886438846588135,
+        31.18619701253354
+      ]
+    }
+  },
+  {
+    "id": 161,
+    "properties": {
+      "id": 161,
+      "localisation_detaillee": "Rue Ibn Battouta. Selon Mahloud Bey, côté nord de L1",
+      "num_tkaczow": "10",
+      "fid": 161,
+      "zone": "Minet el Bassal",
+      "commentaire": "Citerne romaine tardive, byzantine ou même \"early arab\"",
+      "x": 3327137.5154995276,
+      "y": 3657599.410464156,
+      "lon_wgs84": 29.888184825406768,
+      "lat_wgs84": 31.191156455087025
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.8883056640625,
+        31.191107330006048
+      ]
+    }
+  },
+  {
+    "id": 162,
+    "properties": {
+      "zone": "Minet el Bassal",
+      "localisation_detaillee": "Sur la côte à côté du Port Ouest",
+      "x": 3326995.525197835,
+      "y": 3657557.112327717,
+      "lat_wgs84": 31.190831410859285,
+      "fid": 162,
+      "id": 162,
+      "num_tkaczow": "10A",
+      "commentaire": "Localisation difficile (voir p. 63). Citerne byzantine avec éléments réutilisés (chapiteaux databes aux IVe et VIIe siècles)",
+      "lon_wgs84": 29.886909304824695
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.88706111907959,
+        31.19076774615634
+      ]
+    }
+  },
+  {
+    "id": 160,
+    "properties": {
+      "id": 160,
+      "commentaire": "Probablement matérieux romains réutilisés dans un bâtiment arabe",
+      "x": 3326820.5850856877,
+      "y": 3657549.175284807,
+      "fid": 160,
+      "zone": "Minet el Bassal",
+      "localisation_detaillee": "A proximité de l'Arsenal, sur la côte ancienne, un peu au nord-est de la Mosquée des Mille Colonnes",
+      "num_tkaczow": "7A",
+      "lon_wgs84": 29.88533779105922,
+      "lat_wgs84": 31.190770417740875
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.88554835319519,
+        31.190694322461056
+      ]
+    }
+  },
+  {
+    "id": 159,
+    "properties": {
+      "num_tkaczow": "7",
+      "commentaire": "Mosquée des Mille Colonnes, elements (surtout colonnes) réutilisés, datés à l'époque romaine tardive",
+      "x": 3326756.5340580116,
+      "lon_wgs84": 29.88476241088797,
+      "lat_wgs84": 31.188818033648833,
+      "labelFr": "Mosquée des Milles Colonnes",
+      "fid": 159,
+      "zone": "Minet el Bassal",
+      "localisation_detaillee": "Selon Mahmoud Bey, le site est sur le côté sud de la rue L1, adjacent aux murs de la ville, sur la rive occidentale du canal",
+      "y": 3657295.1139760897,
+      "id": 159
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.884958267211914,
+        31.188757751934176
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "properties": {
+      "id": 89,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "A l'extrémité ouest de la rue Alexandre le Grand",
+      "num_tkaczow": "96A",
+      "commentaire": "chantier Heikal",
+      "x": 510272.2,
+      "y": 943771.9,
+      "lon_wgs84": 29.90284,
+      "lat_wgs84": 31.202166,
+      "labelFr": "Heikal",
+      "fid": 85
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.902832508087158,
+        31.202166083902156
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "properties": {
+      "commentaire": "chantier Moustaki et Abd el Amid Pasha",
+      "lat_wgs84": 31.201849,
+      "labelFr": "Moustaki/Abd el-Amid Pasha",
+      "y": 943737.6,
+      "lon_wgs84": 29.901993,
+      "fid": 86,
+      "id": 90,
+      "zone": "Port Est, Césaréum",
+      "localisation_detaillee": "A l'extrémité ouest de la rue Alexandre le Grand, juste au sud de la station de tramway Ramleh",
+      "num_tkaczow": "96B-C",
+      "x": 510191.22
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901984930038452,
+        31.201854070392514
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "properties": {
+      "lon_wgs84": 29.90344,
+      "lat_wgs84": 31.2021,
+      "id": 96,
+      "localisation_detaillee": "Dans la parcelle au nord-ouest des facultés dentaire et de médecine",
+      "y": 943764.25,
+      "x": 510329.47,
+      "labelFr": "Finney",
+      "fid": 92,
+      "zone": "Port Est, Césaréum",
+      "num_tkaczow": "95",
+      "commentaire": "chantier Finney"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.903433322906494,
+        31.20210184591076
+      ]
+    }
+  },
+  {
+    "id": 208,
+    "properties": {
+      "fid": 208,
+      "num_tkaczow": "39",
+      "y": 3658050.305693816,
+      "localisation_detaillee": "Rue Nabi Daniel, côté est de la rue, adjacent au Couvent des Soeurs Franciscanes",
+      "commentaire": "Colonnade et vestiges, époque romaine tardive",
+      "x": 3328666.4674491542,
+      "lon_wgs84": 29.90191963445711,
+      "lat_wgs84": 31.194621334851803,
+      "id": 208,
+      "zone": "Centre"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.901834726333618,
+        31.194604054988517
+      ]
+    }
+  },
+  {
+    "id": 217,
+    "properties": {
+      "labelFr": "Terra Santa",
+      "fid": 217,
+      "id": 217
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.918335676193237,
+        31.20320306258445
+      ]
+    }
+  },
+  {
+    "id": 134,
+    "properties": {
+      "num_tkaczow": "6",
+      "x": 3326508.0243490073,
+      "zone": "Gabbari et Minet el Bassal",
+      "localisation_detaillee": "Selon le plan de Mahmoud Bey, zone de l'angle nord-ouest des murs de la ville (près de la fin occidentale de L1)",
+      "commentaire": "Murs et porte ouest ",
+      "y": 3657319.023279618,
+      "lon_wgs84": 29.882530010189463,
+      "lat_wgs84": 31.189001771110693,
+      "fid": 134,
+      "id": 134
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        29.885655641555786,
+        31.186940460141543
+      ]
+    }
+  }
+]
